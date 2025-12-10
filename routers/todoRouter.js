@@ -1,5 +1,6 @@
 const express = require('express');
-const Todo = require('../models/todo');
+// Case-sensitive filesystems (like Linux) require matching filename casing
+const Todo = require('../models/Todo');
 
 const router = express.Router();
 
